@@ -1,0 +1,25 @@
+{
+  "species": "Papilio machaon",
+  "common": "common yellow swallowtail",
+  "assembly": "ilPapMach1.1 (GCF_912999745.1)",
+  "annotation": "NCBI RefSeq, ilPapMach1.1",
+  "fly": false,
+  "idword": "LOC number or gene symbol",
+  "namerule": "are the NCBI RefSeq names, which for this genome are often LOC numbers, so try a gene symbol, part of the protein description, or the LOC number itself",
+  "examples": [
+    "wg",
+    "dpp",
+    "hh",
+    "Dll",
+    "optix",
+    "en",
+    "ci",
+    "Antp",
+    "Ubx",
+    "sal"
+  ],
+  "hint_bar": "Gene, LOC number, protein name, or sequence",
+  "hint_hero": "Search a gene or protein name, or paste a sequence",
+  "genome_mb": 252,
+  "ot_search": "complete to 4 mismatches, NGG and NAG PAMs, both strands, whole assembly (252.1 Mb)"
+}
